@@ -1,3 +1,7 @@
+## Creating issues for features/bugs/questions
+When creating an issue, it is essential to provide a clear and descriptive description related to the problem/feature so that the assigned developer will know exactly what is expected. Any related issues to the ticket should also be mentioned.
+
+## Workflow
 In order to maintain the quality of our code(through code reviews) and prevent conflicts from arising, follow these steps:
 
 * Clone the repository <br>
