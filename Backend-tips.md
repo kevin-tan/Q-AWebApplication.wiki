@@ -20,7 +20,7 @@ public class Reply{
    }
 }
 ```
-This is infinite loop if there is a GET request on a ForumPost entity. In order to stop this loop, we will add the @JsonIgnore in the Reply object on the ForumPost field because it is the smallest dependent object in the loop.
+This is infinite loop if there is a GET request on a ForumPost entity. In order to stop this loop, we will add the @JsonIgnore in the Reply object on the ForumPost field because it is the last object before looping back to the beginning.
 ```
 @Entity
 public class Reply{
