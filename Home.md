@@ -6,4 +6,4 @@
 ### [Git Workflow](https://github.com/kevin-tan/Q-AWebApplication/wiki/Git-Workflow)
 ### [GitHub Labels](https://github.com/kevin-tan/Q-AWebApplication/wiki/GitHub-Labels)
 ### [Meetings](https://github.com/kevin-tan/Q-AWebApplication/wiki/Meetings)
-### [REST API (updated frequently)](https://github.com/kevin-tan/Q-AWebApplication/wiki/Backend-REST-Endpoints-(updated-frequently))
+### [REST API (updated frequently)](https://github.com/kevin-tan/Q-AWebApplication/wiki/REST-API-(updated-frequently))
