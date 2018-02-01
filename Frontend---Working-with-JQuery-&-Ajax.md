@@ -29,3 +29,32 @@ $(document).ready(function(){
 - It is possible to extract the `{'message': $("#message").val(), 'author': $("#author").val()}` into a variable before giving it to the function `JSON.stringify()`.
 - Inside the { }, it is a key-value pair for the json, the left being the property of the object and the right being the value from the text field in the form. In JQuery, the HTML fields are referenced by id, the following is the JQuery syntax `$(#fieldID)`. To retrieve the value we call the `val()` function on it, `$(#fieldName).val()`.
 - This can serve as a template for doing DELETE, POST and PUT request to the backend, simply replace the type to `"POST"`, `"PUT"`, or `"DELETE"`
+
+## A simple GET request with JQuery and AJAX
+- The difference between a GET request from the rest is how we will want to handle the data, the following is template on doing a GET request with JQuery and AJAX,
+```
+$(document).ready(function(){
+    var results = {};
+    $.ajax({
+       type: "GET",
+       url: "http://localhost:8080/questions",
+       dataType: "json",
+       contentType: "application/json"
+       success: function(data){
+         //Success use data to retrieve all values from json
+         results = data;
+       },
+       error: function(e){
+         //Error display messgge
+       }
+     });
+});
+```
+- The `sucess:` and `error:` parameters in the AJAX can be used also with `PUT`, `POST` and `DELETE` requests. All requests usually return a value so it is **preferable** to use the `success:` and `error:` parameters when requesting form the back-end.
+- Most of the times we will be dealing with an array of objects in the json received, to loop through each item the following JQuery syntax can be used inside the `success:function(data){}`:
+```
+$.each(data, function(i, item) {
+    //Do something with each data
+    //use data.propertyName to retrieve specific properties of the object
+});
+```
