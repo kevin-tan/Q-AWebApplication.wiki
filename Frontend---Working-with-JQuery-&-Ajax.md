@@ -60,6 +60,7 @@ $.each(data, function(i, item) {
 ```
 - A typical json response from the backend is the following
 ```
+[
     {
         "id": 0,
         "updatedTime": "Feb 1, 2018, 11:21:16 AM",
@@ -102,4 +103,5 @@ $.each(data, function(i, item) {
             "totalVotes": 1
         }
     }
+]
 ```
