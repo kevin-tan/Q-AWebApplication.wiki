@@ -60,20 +60,19 @@ $.each(data, function(i, item) {
 ```
 - A typical json response from the backend is the following
 ```
+//Array of 2 questions
 [
     {
         "id": 0,
         "updatedTime": "Feb 1, 2018, 11:21:16 AM",
         "postedDate": "Feb 1, 2018, 11:21:16 AM",
         "message": "This question post",
-        "author": "Kevin",
         "answerModel": [
             {
                 "id": 1,
                 "updatedTime": "Feb 1, 2018, 11:21:46 AM",
                 "postedDate": "Feb 1, 2018, 11:21:46 AM",
                 "message": "This answer post",
-                "author": "Kevin",
                 "votes": {
                     "id": 2,
                     "upVotes": 1,
@@ -94,7 +93,6 @@ $.each(data, function(i, item) {
         "updatedTime": "Feb 1, 2018, 11:23:31 AM",
         "postedDate": "Feb 1, 2018, 11:23:31 AM",
         "message": "This question post 2",
-        "author": "Kevin",
         "answerModel": [],
         "votes": {
             "id": 5,
