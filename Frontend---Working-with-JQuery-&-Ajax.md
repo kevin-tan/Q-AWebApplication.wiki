@@ -1,0 +1,31 @@
+## A simple HTML5 form POST/PUT/DELETE request to backend with JQuery and AJAX
+- The first thing to include when working with JQuery and AJAX is to import the dependencies in the html page with the following:
+`<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>`
+- Next is to write your JQuery and AJAX request to the backend, first create the JavaScript file and add it to your html page like so, 
+`<script src="JQueryAjaxExample.js"></script>`
+- Create a simple form in your html page like so,
+```
+<form id="form" name="form">
+    Message: <input type="text" name="message" id="message"><br>
+    Author: <input type="text" name="author" id="author"><br>
+    <input type="submit" value="submit" id="submit">
+</form>
+```
+- In your .js file, a simple JQuery & AJAX request in the backend to create and save this post is done as follows,
+```
+$(document).ready(function(){
+    $("#form").submit(function(e){
+        e.preventDefault();
+        $.ajax({
+            url: "http://localhost:8080/questions",
+            type: "POST",
+            dataType: "json",
+            contentType: "application/json",
+            data: JSON.stringify({'message': $("#message").val(), 'author': $("#author").val()})
+        })
+    });
+});
+```
+- It is possible to extract the `{'message': $("#message").val(), 'author': $("#author").val()}` into a variable before giving it to the function `JSON.stringify()`.
+- Inside the { }, it is a key-value pair for the json, the left being the property of the object and the right being the value from the text field in the form. In JQuery, the HTML fields are referenced by id, the following is the JQuery syntax `$(#fieldID)`. To retrieve the value we call the `val()` function on it, `$(#fieldName).val()`.
+- This can serve as a template for doing DELETE, POST and PUT request to the backend, simply replace the type to `"POST"`, `"PUT"`, or `"DELETE"`
