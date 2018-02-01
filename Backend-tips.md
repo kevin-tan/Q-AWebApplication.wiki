@@ -1,7 +1,7 @@
 ## Displaying the full json with all attributes
-- When you have a @OneToOne, @OneToMany annotation on object fields in a model, and those objects also have annotation @OneToOne, @ManyToOne referenced in the object iteself. We require the @JsonIgnore to break the infinite cycle between the two dependencies, this is to say, we usually place this annotation on the smallest dependent one. (Below is an example)
+- When you have a `@OneToOne`, `@OneToMany `annotation on object fields in a model, and those objects also have annotation `@OneToOne`, `@ManyToOne` referenced in the object iteself. We require the `@JsonIgnore` to break the infinite cycle between the two dependencies, this is to say, we usually place this annotation on the smallest dependent one. (Below is an example)
 
-Say we have a ForumPost entity, this has an Reply object with an annotation @OneToMany (meaning many Reply maps to only a single ForumPost)
+Say we have a ForumPost entity, this has an Reply object with an annotation `@OneToMany` (meaning many Reply maps to only a single ForumPost)
 ```
 @Entity
 public class ForumPost {
@@ -20,7 +20,7 @@ public class Reply{
    }
 }
 ```
-This is infinite loop if there is a GET request on a ForumPost entity. In order to stop this loop, we will add the @JsonIgnore in the Reply object on the ForumPost field because it is the last object before looping back to the beginning.
+This is infinite loop if there is a GET request on a ForumPost entity. In order to stop this loop, we will add the `@JsonIgnore` in the Reply object on the ForumPost field because it is the last object before looping back to the beginning.
 ```
 @Entity
 public class Reply{
@@ -31,3 +31,5 @@ public class Reply{
    }
 }
 ```
+## Connecting to front-end
+- All the `@RestController` will require a `@CrossOrigins` to allow the front-end application to request/modify the database.
