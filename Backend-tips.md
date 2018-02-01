@@ -32,4 +32,4 @@ public class Reply{
 }
 ```
 ## Connecting to front-end
-- All the `@RestController` will require a `@CrossOrigins` to allow the front-end application to request/modify the database.
+- All the `@RestController` will require a `@CrossOrigin` to allow the front-end application to request/modify the database.
