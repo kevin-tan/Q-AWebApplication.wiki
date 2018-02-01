@@ -58,3 +58,34 @@ $.each(data, function(i, item) {
     //use data.propertyName to retrieve specific properties of the object
 });
 ```
+- A typical json response from the backend is the following
+```
+    {
+        "id": 0,
+        "updatedTime": "Feb 1, 2018, 11:21:16 AM",
+        "postedDate": "Feb 1, 2018, 11:21:16 AM",
+        "message": "This question post",
+        "author": "Kevin",
+        "answerModel": [
+            {
+                "id": 1,
+                "updatedTime": "Feb 1, 2018, 11:21:46 AM",
+                "postedDate": "Feb 1, 2018, 11:21:46 AM",
+                "message": "This answer post",
+                "author": "Kevin",
+                "votes": {
+                    "id": 2,
+                    "upVotes": 1,
+                    "downVotes": 0,
+                    "totalVotes": 1
+                }
+            }
+        ],
+        "votes": {
+            "id": 1,
+            "upVotes": 1,
+            "downVotes": 0,
+            "totalVotes": 1
+        }
+    }
+```
