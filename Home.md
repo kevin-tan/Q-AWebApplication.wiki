@@ -1,9 +1,11 @@
 # **Welcome to the Q-AWebApplication wiki!**
-## Table of Content
-### [Backend tips](https://github.com/kevin-tan/Q-AWebApplication/wiki/Backend-tips)
+## Workflow
 ### [Coding Standards](https://github.com/kevin-tan/Q-AWebApplication/wiki/Coding-Standards)
-### [Frontend Working with JQuery & Ajax](https://github.com/kevin-tan/Q-AWebApplication/wiki/Frontend---Working-with-JQuery-&-Ajax)
 ### [Git Workflow](https://github.com/kevin-tan/Q-AWebApplication/wiki/Git-Workflow)
 ### [GitHub Labels](https://github.com/kevin-tan/Q-AWebApplication/wiki/GitHub-Labels)
 ### [Meetings](https://github.com/kevin-tan/Q-AWebApplication/wiki/Meetings)
+## FRONTEND Resources
+### [Frontend Working with JQuery & Ajax](https://github.com/kevin-tan/Q-AWebApplication/wiki/Frontend---Working-with-JQuery-&-Ajax)
 ### [REST API (updated frequently)](https://github.com/kevin-tan/Q-AWebApplication/wiki/REST-API-(updated-frequently))
+## BACKEND Resources
+### [Backend tips](https://github.com/kevin-tan/Q-AWebApplication/wiki/Backend-tips)
