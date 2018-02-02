@@ -9,5 +9,5 @@
 ## SCRUMs
 
 * Sunday
-* Tuesday
-* Thursday
+* Wednesday
+* Friday
