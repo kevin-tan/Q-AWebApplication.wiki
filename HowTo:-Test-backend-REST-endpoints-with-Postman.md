@@ -10,7 +10,7 @@
 ## Testing backend with Postman
 1. First download and install [Postman](https://www.getpostman.com/).
 2. Open Postman and skip sign-up (or you can sign-up if you want), and start writing requests.
-3. All request begin with `http://localhost:8080/` , followed by the REST endpoints provided on the wiki page [REST API]()
+3. All request begin with `http://localhost:8080/` , followed by the REST endpoints provided on the wiki page [REST API](https://github.com/kevin-tan/Q-AWebApplication/wiki/REST-API-(updated-frequently))
 - If you're doing a PUT/POST request you must also include a body of the json including the properties of the object you want to send. You must also chose the `JSON (application/json) type` . <br/>
 ![](https://cdn.discordapp.com/attachments/346330895113781250/409125667339239425/unknown.png)
 - An example below is a typical POST of a question/response,
