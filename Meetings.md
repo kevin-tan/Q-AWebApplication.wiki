@@ -5,3 +5,9 @@
 
 * Wednesday, January 31st
 <br>20 minutes
+
+## SCRUMs
+
+* Sunday
+* Tuesday
+* Thursday
