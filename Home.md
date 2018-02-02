@@ -11,4 +11,4 @@
 ## API
 ### [REST API (updated frequently)](https://github.com/kevin-tan/Q-AWebApplication/wiki/REST-API-(updated-frequently))
 ## HowTo's
-### [HowTo: Test backend REST endpoints with Postman] (https://github.com/kevin-tan/Q-AWebApplication/wiki/HowTo:-Test-backend-REST-endpoints-with-Postman)
+### [HowTo: Test backend REST endpoints with Postman](https://github.com/kevin-tan/Q-AWebApplication/wiki/HowTo:-Test-backend-REST-endpoints-with-Postman)
