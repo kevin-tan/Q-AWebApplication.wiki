@@ -20,3 +20,10 @@
 }
 ```
 **NOTE:** Changes can be made to the object properties so the json content will change.
+## Clearing the database
+- Using this line `SET FOREIGN_KEY_CHECKS=0; DROP TABLE table_name; SET FOREIGN_KEY_CHECKS=1;` , we it will drop the table named `table_name` . 
+- Be sure the database is selected under the `SCHEMA`, to execute press on the lightning icon at the top of the application in mySQL workbench.
+- To drop multiple tables in one script write the following, <br/>
+```
+SET FOREIGN_KEY_CHECKS=0; DROP TABLE table_name_1; DROP TABLE table_name_2; DROP TABLE table_name_3; SET FOREIGN_KEY_CHECKS=1;
+```
