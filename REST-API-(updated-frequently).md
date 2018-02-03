@@ -10,5 +10,6 @@
 - PUT /user/{userId}/questions/{questionId}, update a question posted by the user
 ### DELETE
 - DELETE /user/{userId}/questions/{questionId}, delete a question posted by the user
+
 **_The striked out URIs will be getting changed, this page will be updated when that is complete_**
 ## Answers
