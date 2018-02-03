@@ -31,5 +31,6 @@ public class Reply{
    }
 }
 ```
+Another important thing to remember is to give a `mappedBy =""` attribute to a `@OneToMany` annotation, this will let MySQL know what the many objects will be mapped with.
 ## Connecting to front-end
 - All the `@RestController` will require a `@CrossOrigin` to allow the front-end application to request/modify the database.
