@@ -11,3 +11,11 @@
 - `DELETE /user/{userId}/questions/{questionId}`, delete a question posted by the user
 
 ## Answers
+### GET
+- **NOTE** : the replies will be retrieved via question post
+### POST
+- `POST /user/{userId}/questions/{questionId}/replies`, reply to a question by a user
+### PUT
+- `PUT /user/{userId}/questions/{questionId}/replies/{replyId}`, update a response made by the user
+### DELETE
+- `DELETE /user/{userId}/questions/{questionId}/replies/{replyId}`, delete the response made by the user
