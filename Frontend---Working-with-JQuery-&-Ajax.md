@@ -11,7 +11,7 @@
     <input type="submit" value="submit" id="submit">
 </form>
 ```
-- In your .js file, a simple JQuery & AJAX request in the backend to create and save this post is done as follows,
+- In your .js file, a simple JQuery & AJAX request to the backend to create and save this post is done as follows,
 ```
 $(document).ready(function(){
     $("#form").submit(function(e){
