@@ -15,6 +15,13 @@
 * Sagar will be working on the login feature. Discussed whether Spring Security or our own implementation would be better. Concluded that we will try Spring Security but if it is not ideal we will move to our own implementation. 
 * Kevin is currently working on the VoteModel (upvotes, downvotes), the voting mechanism is functional but there is an issue with the VoteController (involving retrieving the set of users who voted) which he is working to resolve today.
 
+### Wednesday, February 7th
+* Shane: Will commit his branch and begin working on tickets assigned using Angular 
+* Shawn: Committed templates and set up environment for Angular, will work on the index.html
+* Karthi: Will work on the index.html and Angular
+* Kevin: Added tests, did some cleanup on the RoleModel
+* Sagar: Working on the register and login feature
+
 ## SCRUMs
 
 * Sunday
