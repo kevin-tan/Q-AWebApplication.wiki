@@ -1,3 +1,6 @@
+# **Postman link to collection containing all URIs currently implemented into master**
+https://www.getpostman.com/collections/13fece813469449b82a5
+
 ## Questions
 ### GET
 - `GET /questions`, get all questions in the database
