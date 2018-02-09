@@ -6,6 +6,7 @@
 ### [Meetings](https://github.com/kevin-tan/Q-AWebApplication/wiki/Meetings)
 ## FRONTEND Resources
 ### [Frontend Working with JQuery & Ajax](https://github.com/kevin-tan/Q-AWebApplication/wiki/Frontend---Working-with-JQuery-&-Ajax)
+### [Setting up Angular environment](https://github.com/kevin-tan/Q-AWebApplication/wiki/Setting-up-Angular-5-environment)
 ## BACKEND Resources
 ### [Backend tips](https://github.com/kevin-tan/Q-AWebApplication/wiki/Backend-tips)
 ## API
