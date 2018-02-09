@@ -16,6 +16,7 @@
 * Kevin is currently working on the VoteModel (upvotes, downvotes), the voting mechanism is functional but there is an issue with the VoteController (involving retrieving the set of users who voted) which he is working to resolve today.
 
 ### Wednesday, February 7th
+* 20 minutes
 * Shane: Will commit his branch and begin working on tickets assigned using Angular 
 * Shawn: Committed templates and set up environment for Angular, will work on the index.html
 * Karthi: Will work on the index.html and Angular
