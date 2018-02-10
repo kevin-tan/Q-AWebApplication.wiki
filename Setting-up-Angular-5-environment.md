@@ -1,6 +1,6 @@
 * Install NodeJS and NPM from https://nodejs.org/en/download/, you can check the versions you have installed by running `node -v` and `npm -v` from the command line.
 
-* Install Angular CLI by running `npm install -g @angular/cli` in the project root folder (where the package.json is located).\
+* Install Angular CLI by running `npm install -g @angular/cli` in the project root folder (where the package.json is located).
 
 * Start the application by running `ng serve` from the command line in the project root folder.
 
