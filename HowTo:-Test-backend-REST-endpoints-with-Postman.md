@@ -25,5 +25,5 @@
 - Be sure the database is selected under the `SCHEMA`, to execute press on the lightning icon at the top of the application in mySQL workbench.
 - To drop multiple tables in one script write the following, <br/>
 ```
-SET FOREIGN_KEY_CHECKS=0; DROP TABLE table_name_1; DROP TABLE table_name_2; DROP TABLE table_name_3; SET FOREIGN_KEY_CHECKS=1;
+SET FOREIGN_KEY_CHECKS=0; DROP TABLE table_name_1, table_name_2, table_name_3; SET FOREIGN_KEY_CHECKS=1;
 ```
