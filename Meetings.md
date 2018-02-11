@@ -17,15 +17,22 @@
 
 ### Wednesday, February 7th
 * 20 minutes
-* Shane: Will commit his branch and begin working on tickets assigned using Angular 
-* Shawn: Committed templates and set up environment for Angular, will work on the index.html
-* Karthi: Will work on the index.html and Angular
-* Kevin: Added tests, did some cleanup on the RoleModel
-* Sagar: Working on the register and login feature
+* Shane: Will commit his branch and begin working on tickets assigned using Angular .
+* Shawn: Committed templates and set up environment for Angular, will work on the index.html.
+* Karthi: Will work on the index.html and Angular.
+* Kevin: Added tests, did some cleanup on the RoleModel.
+* Sagar: Working on the register and login feature.
 
 ### Friday, February 9th
-
-_fill out_
+* 30 minutes
+* General: Discussion about index.html. Frontend needs to write a Wiki on working with Angular so there are templates to follow. Login will be first priority in terms of functionality.
+* Shane: Will do the dashboard with angular (page that displays all questions).
+* Shurid: Will work on the Q/A  page.
+* Luca: Will work on the choosing best answer feature.
+* Shawn: Greeting page (adding angular), also the Q/A page (asking, post answer).
+* Karthi: Will work on login/registration, and will look into how the "session variable" works.
+* Kevin: Implemented vote function, will write tests for repositories and voting.
+* Sagar: Implemented login and registration, will write tests for these.
 
 ### Sunday, February 11th
 * 20 minutes
