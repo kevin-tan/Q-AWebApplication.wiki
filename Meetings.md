@@ -37,7 +37,7 @@
 ### Sunday, February 11th
 * 20 minutes
 * Shane: 
-* Shurid: 
+* Shurid: Still learning Angular and will on working on the answer page
 * Luca: Merged the best answer feature api, so for this week will work on the rest of tasks assigned.
 * Shawn: Initially was going to work on QA page, but login/register/dashboard is a bigger priority so will work on that instead.
 * Karthi: Working on the login functionality (using Angular), discussed how the session variable would be saved (local storage or browser storage), decided that the user would stay logged in so local storage would be preferable, with that complete plans to work on registration.
