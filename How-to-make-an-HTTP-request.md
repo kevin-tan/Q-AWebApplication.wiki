@@ -5,6 +5,7 @@ https://github.com/kevin-tan/Q-AWebApplication/wiki/REST-API-(updated-frequently
 Import the **services** and **components** that you are working with. Also, import the **HttpClientModule**.
 
 `**import { QuestionsService } from "./questions.service";**`
+
 `**import { HttpClientModule } from '@angular/common/http';**`
 
 `@NgModule({`
