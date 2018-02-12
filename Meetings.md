@@ -41,7 +41,7 @@
 * Luca: Merged the best answer feature api, so for this week will work on the rest of tasks assigned.
 * Shawn: Initially was going to work on QA page, but login/register/dashboard is a bigger priority so will work on that instead.
 * Karthi: Working on the login functionality (using Angular), discussed how the session variable would be saved (local storage or browser storage), decided that the user would stay logged in so local storage would be preferable, with that complete plans to work on registration.
-* Kevin: Will write tests for all the repositories, andt he  VoteController.
+* Kevin: Will write tests for all the repositories, and the  VoteController.
 * Sagar: Login/Register is implemented, will move on to writing corresponding unit tests.
 
 ## SCRUMs
