@@ -22,3 +22,34 @@ https://www.getpostman.com/collections/13fece813469449b82a5
 - `PUT /user/{userId}/questions/{questionId}/replies/{replyId}`, update a response made by the user
 ### DELETE
 - `DELETE /user/{userId}/questions/{questionId}/replies/{replyId}`, delete the response made by the user
+
+## LeaderBoard
+### GET
+- `GET /leaderboard`, gets all users ordered by reputation
+
+## Login
+### POST
+- `POST /login`, evaluates parameters and logs in
+
+## Register
+### POST
+- `POST /register`, registers a user into the database
+
+## Roles
+### GET
+- `GET /user/{userId}/roles`, gets the roles of a user
+- `GET /user/{userId}/roles/promote`, promotes a user
+- `GET /user/{userId}/roles/demote`, demotes a user
+
+## Voting
+### GET
+- `GET /user/{userId}/questions/{questionId}/upVote`, upvotes a question
+- `GET /user/{userId}/questions/{questionId}/downVote`, downvotes a question
+- `GET /user/{userId}/questions/{questionId}/unVote`, removes a vote for a question
+- `GET /user/{userId}/questions/{questionId}/replies/{replyId}/upVote`, upvotes an answer
+- `GET /user/{userId}/questions/{questionId}/replies/{replyId}/downVote`, downvotes an answer
+- `GET /user/{userId}/questions/{questionId}/replies/{replyId}/unVote`, removes a vote for an answer
+- `GET /questions/{questionId}/upVotedUsers`, gets all ids of users who upvoted this question
+- `GET /questions/{questionId}/replies/{replyId}/upVotedUsers`, gets all ids of users who upvoted this reply
+- `GET /questions/{questionId}/bestAnswer/{answerId}`, updates the best answer for a question
+- `GET /questions/{questionId}/bestAnswer`, gets the best answer for a question
