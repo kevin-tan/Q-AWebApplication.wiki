@@ -44,6 +44,17 @@
 * Kevin: Will write tests for all the repositories, and the  VoteController.
 * Sagar: Login/Register is implemented, will move on to writing corresponding unit tests.
 
+### Thursday, February 15th
+* 1 hour
+* General: Sprint Planning for sprint 3 -- all the issues have been created and assigned 
+* Shane: Implemented the dashboard (page displaying all questions) with working back end communication, will improve the CSS.
+* Shawn: Will be refactoring and improving current front end code with bootstrap.
+* Karthi: Implemented the login and register feature with back end, still not 100% complete but main functionality is there. Will work on fully complete this core feature.
+* Kevin: Wrote several unit tests, mainly for all of the repositories.
+* Sagar: Working on unit tests for loginController and registerController, currently the tests are working but TravisCI is not producing the same results.
+* Shurid: 
+* Luca: 
+
 ## SCRUMs
 
 * Sunday
