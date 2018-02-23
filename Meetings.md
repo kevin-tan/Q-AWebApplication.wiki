@@ -55,6 +55,15 @@
 * Shurid: 
 * Luca: 
 
+### Thursday, February 22nd
+* 30 minutes
+* Shane: Finished with search function on front end, will work on leader board next, searching by categories will be added when back end is finished.
+* Shawn: Finished with QA page (may need adjustments), will work on upvoting and downvoting questions/answers.
+* Karthi: Mostly done with the user profile, still working on displaying all of the user's posted questions/replies, will work on "forgot password" afterwards.
+* Kevin: Will work on unit tests for new controllers.
+* Sagar: Working on adding categories to questions, and function to search by category (will need to change unit tests and update REST endpoints wiki)
+* Luca: Will work on backend for "forgot password function"
+* Shurid: 
 ## SCRUMs
 
 * Sunday
