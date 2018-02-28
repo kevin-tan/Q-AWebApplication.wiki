@@ -64,6 +64,18 @@
 * Sagar: Working on adding categories to questions, and function to search by category (will need to change unit tests and update REST endpoints wiki)
 * Luca: Will work on backend for "forgot password function"
 * Shurid: 
+
+### Tuesday, February 27th
+* 1 hour
+* General: Discussed possibility to edit replies/questions, changing user passwords, small changes to UI 
+* Shane: Finished leader board, working on searching by category
+* Shawn: Finished with Q/A page with the voting functionality
+* Karthi: User profile is done, will work on the forget password functionality
+* Kevin: Changed the back end for replies to provide parent question (for user profile post history)
+* Sagar: Added question categories and search by categories implementation
+* Luca: Added forget password implementation (security question/answer)
+* Shurid: Finished "Ask a question" page
+
 ## SCRUMs
 
 * Sunday
