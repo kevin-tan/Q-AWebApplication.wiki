@@ -91,7 +91,7 @@
 * Shurid: Will work on cleaning up the HTML/CSS on the dashboard and main page
 
 ### Wednesday, March 7th
-# 1 hour
+* 1 hour
 General: Had discussion on how our block diagram should look with regard to the architecture we currently have in place, came to a consensus and pushed block diagram to the wiki. 
 * Shane: Finished with the best answer functionality and filtering questions, just needs to sort out some conflicts before pushing to master
 * Shawn: Editing/deleting questions and answers is now implemented, will get started on figuring out front end tests
