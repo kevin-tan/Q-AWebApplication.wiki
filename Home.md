@@ -1,5 +1,6 @@
 # **Welcome to the Q-AWebApplication wiki!**
 ## Workflow
+### [User Stories](https://github.com/kevin-tan/Q-AWebApplication/wiki/User-Stories)
 ### [Coding Standards](https://github.com/kevin-tan/Q-AWebApplication/wiki/Coding-Standards)
 ### [Git Workflow](https://github.com/kevin-tan/Q-AWebApplication/wiki/Git-Workflow)
 ### [GitHub Labels](https://github.com/kevin-tan/Q-AWebApplication/wiki/GitHub-Labels)
