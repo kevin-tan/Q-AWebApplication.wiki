@@ -76,6 +76,36 @@
 * Luca: Added forget password implementation (security question/answer)
 * Shurid: Finished "Ask a question" page
 
+### Friday, March 2nd
+* 30 minutes
+* General: Had discussion on how we would proceed with creating story descriptions, assigning story points, assessing risk/priority, and creating a task breakdown for each. Concluded that we would make a Google doc containing all of our issues with columns for each piece of information that would be continually updated as more issues are created. Each member would take care of issues assigned to them.
+
+### Sunday, March 4th
+* 30 minutes
+* Shane: Will work on best answer functionality, and displaying questions by category 
+* Shawn: Will work on editing/deleting questions and answers
+* Karthi: Will work on editing user information on profile, and finishing up the forgot password functionality
+* Kevin: Worked on creating a preliminary block diagram and sorting out issue planning
+* Sagar: Also worked on preliminary block diagram, will try to write some missing tests
+* Luca: Start working on his assigned unit tests
+* Shurid: Will work on cleaning up the HTML/CSS on the dashboard and main page
+
+### Wednesday, March 7th
+# 1 hour
+General: Had discussion on how our block diagram should look with regard to the architecture we currently have in place, came to a consensus and pushed block diagram to the wiki. 
+* Shane: Finished with the best answer functionality and filtering questions, just needs to sort out some conflicts before pushing to master
+* Shawn: Editing/deleting questions and answers is now implemented, will get started on figuring out front end tests
+* Karthi: Forgot password functionality is implemented, still working on editing user information
+* Kevin: Finished block diagram and issue planning, will work on last tests
+* Sagar: Could not get around to writing tests, will complete next sprint with integration tests
+* Luca: Will continue working through his tests
+* Shurid: Finished with fixing the aesthetics for the dashboard and main page 
+
+
+### Friday, March 9th
+
+### Sunday, March 11th
+
 ## SCRUMs
 
 * Sunday
