@@ -92,7 +92,7 @@
 
 ### Wednesday, March 7th
 * 1 hour
-General: Had discussion on how our block diagram should look with regard to the architecture we currently have in place, came to a consensus and pushed block diagram to the wiki. 
+* General: Had discussion on how our block diagram should look with regard to the architecture we currently have in place, came to a consensus and pushed block diagram to the wiki. 
 * Shane: Finished with the best answer functionality and filtering questions, just needs to sort out some conflicts before pushing to master
 * Shawn: Editing/deleting questions and answers is now implemented, will get started on figuring out front end tests
 * Karthi: Forgot password functionality is implemented, still working on editing user information
@@ -103,8 +103,21 @@ General: Had discussion on how our block diagram should look with regard to the 
 
 
 ### Friday, March 9th
+* 45 minutes
+* General: Distributed test tickets created for sprint 4 to team members according to what they implemented. Discussed how front end would proceed with testing. Discussed what tests are left for back end, concluded that we are only missing some unit tests, and we can go ahead with integration tests
 
 ### Sunday, March 11th
+* 15 minutes
+* General: Most members were not able to work on the project since last meeting, had a quick discussion on what everyone is working on, what areas need improvement in terms of CSS, and small bugs that currently exist in the project. 
+
+### Wednesday, March 14th
+* 45 minutes
+* Shane: Fixed some existing bugs, working on tests
+* Karthi: Will work on loading screen animation, working on edit user, working on tests
+* Kevin: Finished left over unit tests, worked out how edit user would be supported in the back end
+* Sagar: Finished missing unit tests, one more left to complete then will on integration tests 
+* Luca: Will work on changing password
+* Shurid: Working on HTML/CSS for posting a question (needs complete overhaul)
 
 ## SCRUMs
 
