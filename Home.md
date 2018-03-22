@@ -1,4 +1,6 @@
 # **Welcome to the Q-AWebApplication wiki!**
+## Sprint Burndown Chart
+### [Sprint Burndown Charts](https://github.com/kevin-tan/Q-AWebApplication/wiki/Sprint-Burndown-Chart)
 ## Project Structure
 ### [Project's Design Architecture](https://github.com/kevin-tan/Q-AWebApplication/wiki/Architecture-and-Design)
 ## Workflow
