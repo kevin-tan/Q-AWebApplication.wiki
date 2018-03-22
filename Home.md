@@ -1,4 +1,6 @@
 # **Welcome to the Q-AWebApplication wiki!**
+## Project Structure
+### [Project's Design Architecture](https://github.com/kevin-tan/Q-AWebApplication/wiki/Architecture-and-Design)
 ## Workflow
 ### [User Stories](https://docs.google.com/spreadsheets/d/1m2tPZvXO3-Nl5C0TJXkalAOzlRaBDTi_V_A3sz_eW2E/edit?usp=sharing)
 ### [Coding Standards](https://github.com/kevin-tan/Q-AWebApplication/wiki/Coding-Standards)
