@@ -115,9 +115,21 @@
 * Shane: Fixed some existing bugs, working on tests
 * Karthi: Will work on loading screen animation, working on edit user, working on tests
 * Kevin: Finished left over unit tests, worked out how edit user would be supported in the back end
-* Sagar: Finished missing unit tests, one more left to complete then will on integration tests 
+* Sagar: Finished missing unit tests, one more left to complete then will move on to integration test 
 * Luca: Will work on changing password
 * Shurid: Working on HTML/CSS for posting a question (needs complete overhaul)
+
+### Friday, March 16th
+* 20 minutes
+* General: Quick meeting to reiterate what everyone is working on, there were no issues to discuss and most of the tickets remaining were test tickets.
+
+### Monday, March 19th
+* 30 minutes
+* General: Went over our Github issues to ensure all completed issues are closed and that that everyone knows what needs to be completed before the end of the sprint. Discussed some fixes that need to be made (ensuring that the tickets are created). Back end sorted out how the integration test will be split, they will start working on it right away. Front end ensuring that their tests are consistent with each other and working correctly.
+
+### Thursday, March 22nd
+* 1 hour 30 minutes
+* General: Had discussion on our Github issues to ensure that everything was on track to be closed by tonight, discussed filling out our user stories/story points/risk/priority to make sure every issue is now entered into the document. Took a final look at our application, functionality was fine but there were some small CSS changes that were needed, therefore several small issues related to CSS fixes were made.
 
 ## SCRUMs
 
